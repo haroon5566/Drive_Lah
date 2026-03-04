@@ -1,0 +1,474 @@
+.layout {
+    margin-top: 40px;
+}
+
+.subs-text {
+    font-family: "Museo-sans";
+    font-weight: 700;
+}
+
+.head-text {
+    border-bottom: 1px solid #E6E6E6;
+    padding: 0px 0px 10px 25px;
+    margin-top: 20px;
+}
+
+.syp p {
+    margin-top: 15px;
+    margin-left: 25px;
+    margin-bottom: 0px;
+}
+
+.main {
+    width: 60%;
+    border: 1px solid #E6E6E6;
+    border-radius: 5px;
+}
+
+.wraper-div {
+    display: flex;
+    gap: 10px;
+    justify-content: start;
+    padding: 12px 22px 18px 21px;
+}
+
+.wraper {
+    border: 1px solid #E6E6E6;
+    border-radius: 8px;
+    background: #fff;
+    padding: 5px;
+    margin-bottom: 5px;
+    width: 32%;
+}
+
+.wraper:hover {
+    border: 2px solid #00A3AD;
+    background-color: #e6eaeb;
+}
+
+.wraper h5 {
+    font-family: "Museo-sans";
+    font-weight: 500;
+    font-size: 18px;
+    margin-left: 3px;
+}
+
+.wraper p {
+    gap: 6px;
+    margin: 6px 0;
+    font-family: "Museo-sans";
+    font-weight: 500;
+    font-size: 13px;
+}
+
+.wraper span {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.select-adds {
+    padding: 0px 0px 13px 12px;
+    border-top: 1px solid #E6E6E6;
+    border-bottom: 1px solid #E6E6E6;
+}
+
+/* ================== ADDONS (UPDATED) ================== */
+
+.byo1,
+.byo2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0px;
+    border: 1px solid #E6E6E6;
+    border-radius: 5px;
+    width: 26vw;
+    height: 8vh;
+    padding: 18px 9px 12px 7px;
+    position: relative;
+}
+
+
+.byo2 {
+    margin-top: 38px;
+    padding-top: 22px;
+    /* space for coming soon label */
+}
+
+/* 💛 COMING SOON LABEL */
+.coming-label {
+    position: absolute;
+    top: -15px;
+    left: 10px;
+    background: #E8E8E8;
+    padding: 3px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 4px;
+    z-index: 5;
+    color: grey;
+    font-family: "Museo-sans";
+    font-weight: 700;
+}
+
+.add-card {
+    padding: 15px 0px 0px 25px;
+}
+
+.add {
+    border: 1px solid #E6E6E6;
+    width: 25vw;
+    height: 8vh;
+    color: #B2B2B2;
+}
+
+.add ul {
+    padding-left: 0;
+}
+
+.add ul li {
+    list-style: none;
+    display: inline-block;
+    margin: 15px;
+}
+
+.main p svg {
+    color: #1cc4adff;
+}
+
+.footer-text {
+    padding: 15px 0px 0px 25px;
+}
+
+h5 {
+    font-family: "Museo-sans";
+    font-weight: 500;
+}
+
+p {
+    color: #4A4A4A;
+}
+
+
+
+/* ============================================================ */
+/* -------------------- RESPONSIVE CSS ------------------------ */
+/* ============================================================ */
+
+@media (max-width: 1024px) {
+    .wraper-div {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        /* LEFT SIDE */
+        justify-content: flex-start;
+        width: 100%;
+        gap: 25px;
+        margin-left: 0;
+        /* ensure left alignment */
+        padding-left: 20px;
+        /* थोड़ा left space clean look */
+    }
+
+    .wraper {
+        width: 90%;
+        max-width: 450px;
+        margin-left: 0 !important;
+        /* force left */
+        text-align: left !important;
+    }
+
+    .wraper h5,
+    .wraper p,
+    .wraper span {
+        text-align: left !important;
+    }
+
+    .add {
+        width: 80%;
+        /* laptop par little wider */
+        margin-left: 0;
+        /* left aligned */
+    }
+
+    .add ul {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        /* spacing adjust */
+        flex-wrap: nowrap;
+        /* 1 row */
+    }
+
+    .add ul li {
+        font-size: 13px;
+        white-space: nowrap;
+        /* prevent text break */
+    }
+}
+
+
+
+/* ---------- Tablets (max-width: 992px) ---------- */
+@media (max-width: 992px) {
+
+    .row {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .wraper {
+        width: 45%;
+    }
+
+    .byo1,
+    .byo2,
+    .add {
+        width: 40vw;
+    }
+}
+
+
+
+/* ---------- Mobile (max-width: 768px) ---------- */
+@media (max-width: 768px) {
+
+    /* Hide sidebar */
+    .layout {
+        display: block !important;
+    }
+
+    .layout>div:first-child {
+        display: none;
+    }
+
+    /* Main content full width */
+    .main {
+        width: 100%;
+        padding: 20px;
+        margin: 0 auto;
+    }
+
+    /* WRAPER DIV FIX — vertical full-width */
+    .wraper-div {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+        padding: 0;
+    }
+
+    .wraper {
+        width: 100% !important;
+        margin-bottom: 15px;
+    }
+
+    /* Add-ons full width */
+    .byo1,
+    .byo2,
+    .add {
+        width: 100% !important;
+        height: auto;
+    }
+
+    .byo2 {
+        padding-top: 22px !important;
+    }
+
+
+    .byo1,
+    .byo2 {
+        width: 100% !important;
+        /* full width on mobile */
+        height: auto !important;
+        /* allow text to wrap */
+        padding: 15px !important;
+        /* better spacing */
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .byo2 {
+        margin-top: 38px !important;
+        /* same spacing from BYO1 */
+        margin-bottom: 15px !important;
+        /* equal space before card details */
+    }
+
+    .coming-label {
+        top: -10px;
+        left: 15px;
+        font-size: 10px;
+    }
+
+    /* Footer text responsive */
+    .footer-text {
+        width: 100%;
+        margin: 20px auto 0 auto;
+        padding: 10px;
+        line-height: 1.6;
+    }
+
+    .head-text {
+        padding-left: 0px;
+    }
+
+    .syp p {
+        margin-left: 0px;
+    }
+}
+
+
+
+/* ---------- Small Mobile (max-width: 480px) ---------- */
+@media (max-width: 480px) {
+
+    .head-text {
+        font-size: 14px;
+    }
+
+    .wraper p {
+        font-size: 13px;
+    }
+
+    .wraper span {
+        font-size: 16px;
+    }
+
+    .add ul li {
+        margin: 8px;
+        font-size: 13px;
+    }
+}
+
+
+
+/* ---------- Extra Small Phones (max-width: 425px) ---------- */
+@media (max-width: 425px) {
+    .main {
+        margin-top: 50px;
+    }
+
+    .head-text {
+        padding-left: 0px;
+    }
+
+    .syp p {
+        margin-left: 0px;
+    }
+
+    /* Row vertical */
+    .select-adds .row {
+        flex-direction: column !important;
+        gap: 15px !important;
+    }
+
+    /* Col full width */
+    .select-adds .col {
+        width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    /* BYO cards full width + compact */
+    .byo1,
+    .byo2 {
+        width: 100% !important;
+        padding: 12px !important;
+        height: auto !important;
+        margin: 0 !important;
+        border-radius: 6px !important;
+    }
+
+    /* Coming Soon label adjust */
+    .coming-label {
+        top: -8px !important;
+        left: 10px !important;
+        font-size: 9px !important;
+        padding: 2px 6px !important;
+    }
+
+    /* Text spacing */
+    .addon-text {
+        font-size: 14px !important;
+        line-height: 18px !important;
+    }
+}
+
+
+
+/* ---------- Very Small Phones (max-width: 375px) ---------- */
+@media (max-width:375px) {
+
+    .main {
+        margin-top: 75px !important;
+
+    }
+
+    .head-text {
+        padding-left: 0px;
+    }
+
+    .syp p {
+        margin-left: 0px;
+    }
+
+}
+
+@media (min-width:320px) {
+    .main {
+        margin-top: 10px;
+    }
+
+}
+
+/* ------- Fix card input box for 375px and below ------- */
+@media (max-width: 375px) {
+
+    .add {
+        width: 100% !important;
+        height: auto !important;
+        padding: 10px !important;
+    }
+
+    .add ul {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        /* items wrap on small screens */
+        gap: 8px !important;
+        align-items: center;
+    }
+
+    .add ul li {
+        margin: 0 !important;
+        font-size: 12px !important;
+    }
+
+    .add ul li:nth-child(2) {
+        flex-basis: 100%;
+        /* card number full width */
+        text-align: left;
+    }
+
+    .add ul li:nth-child(3),
+    .add ul li:nth-child(4) {
+        font-size: 12px !important;
+    }
+}
+
+
+/* ------- Very small screens: 320px ------- */
+@media (max-width: 320px) {
+
+    .add {
+        padding: 8px !important;
+    }
+
+    .add ul {
+        gap: 5px !important;
+    }
+
+    .add ul li {
+        font-size: 11px !important;
+    }
+}

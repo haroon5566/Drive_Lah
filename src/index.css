@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: rgb(255, 253, 253);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+@font-face {
+  font-family: "Museo-sans";
+  src: url(./Assets/museo-sans-rounded/MuseoSansRounded100.otf);
+   font-weight: 100;
+}
+@font-face {
+  font-family: "Museo-sans";
+  src: url(./Assets/museo-sans-rounded/MuseoSansRounded300.otf);
+   font-weight: 300;
+}
+@font-face {
+  font-family: "Museo-sans";
+  src: url(./Assets/museo-sans-rounded/MuseoSansRounded500.otf);
+   font-weight: 500;
+}
+@font-face {
+  font-family: "Museo-sans";
+  src: url(./Assets/museo-sans-rounded/MuseoSansRounded700.otf);
+   font-weight: 700;
+}
+@font-face {
+  font-family: "Museo-sans";
+  src: url(./Assets/museo-sans-rounded/MuseoSansRounded900.otf);
+   font-weight: 900;
+}
+@font-face {
+  font-family: "Museo-sans";
+  src: url(./Assets/museo-sans-rounded/MuseoSansRounded1000.otf);
+   font-weight: 1000;
+}

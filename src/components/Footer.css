@@ -1,0 +1,55 @@
+.footer {
+    width: 100%;
+    padding: 10px 20px;
+}
+
+/* Make wrapper a flexbox */
+.footer-btn-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;   /* Desktop default → button right side */
+    margin-left: 0 !important;
+}
+
+.footer-btn-wrapper a {
+    text-decoration: none !important;
+}
+
+.footer-btn {
+    background-color: #FFCD05;
+    border: 2px solid #FFCD05;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    height: 45px;
+    color: #026786;
+}
+
+/* ============ MOBILE (FULL WIDTH + CENTER) ============ */
+@media (max-width: 767px){
+    .footer-btn-wrapper {
+        justify-content: center !important;  /* Center on mobile */
+    }
+
+    .footer-btn-wrapper a,
+    .footer-btn {
+        width: 100% !important;  /* Full width button */
+    }
+}
+
+/* ============ DESKTOP (NORMAL POSITION) ============ */
+@media (min-width: 768px){
+    .footer-btn-wrapper {
+        justify-content: flex-end !important;
+        padding-right: 250px;  
+    }
+
+    .footer-btn-wrapper a {
+        width: auto !important;
+    }
+
+    .footer-btn {
+        width: 200px !important;
+        height: 50px !important;
+    }
+}

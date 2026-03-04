@@ -1,0 +1,220 @@
+@import url('https://fonts.cdnfonts.com/css/museo-sans-rounded');
+/* Sidebar.css */
+
+/* Desktop Styles */
+.list {
+    list-style: none;
+    line-height: 32px;
+    padding-left: 0px;
+}
+
+.sidebar {
+    width: 150px;
+    height: 100vh;
+    margin-left: 120px;
+    margin-top: 26px;
+}
+
+.list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+    font-size: 16px;
+    cursor: pointer;
+    color: #026786;
+}
+
+.list li p {
+    margin-bottom: 0px;
+    color: #026786;
+}
+
+.list li.active {
+    border-left: 4px solid #00A3AD;
+    background-color: #f5faff;
+    font-weight: 600;
+    color: #00A3AD;
+}
+
+.subscription {
+    font-family: "Museo-sans";
+    font-weight: 700;
+}
+
+.active .subscription {
+    color: #00A3AD !important;
+    font-family: "Museo-sans";
+    font-weight: 900;
+}
+
+.device {
+    color: #B2B2B2 !important;
+    font-family: "Museo-sans";
+    font-weight: 500;
+}
+
+.active .device {
+    color: #00A3AD !important;
+    /* jo bhi color chaho */
+    font-family: "Museo-sans";
+    font-weight: 900;
+}
+
+/* Mobile Sidebar - Hidden by Default */
+.mobile-sidebar {
+    display: none;
+}
+
+/* ---------------------------------- */
+/* Tablet (max-width: 992px) */
+/* ---------------------------------- */
+@media (max-width: 992px) {
+    .sidebar {
+        width: 130px;
+        margin-left: 120px;
+    }
+
+    .list li {
+        font-size: 15px;
+        padding: 7px 10px;
+    }
+}
+
+/* ---------------------------------- */
+/* Mobile (max-width: 768px) */
+/* ---------------------------------- */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 120px;
+        margin-left: 20px;
+    }
+
+    .list li {
+        font-size: 14px;
+        padding: 6px 8px;
+    }
+}
+
+/* ---------------------------------- */
+/* Small Mobile (max-width: 480px) */
+/* ---------------------------------- */
+@media (max-width: 480px) {
+    .sidebar {
+        display: none;
+    }
+
+    /* Mobile Sidebar Styles - NOW BELOW NAVBAR */
+    .mobile-sidebar {
+        display: block;
+        position: fixed;
+        top: 80px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 90%;
+        max-width: 350px;
+        background: white;
+        border-radius: 5px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+        z-index: 1000;
+        overflow: hidden;
+    }
+
+    .mobile-sidebar-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 20px;
+        background: white;
+        color: rgba(0, 0, 0, 0.685);
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 0.3s ease;
+    }
+
+
+
+    .mobile-arrow {
+        transition: transform 0.3s ease;
+        font-size: 14px;
+    }
+
+    .mobile-arrow.open {
+        transform: rotate(180deg);
+    }
+
+    .mobile-sidebar-content {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.5s ease;
+    }
+
+    .mobile-sidebar-content.open {
+        max-height: 400px;
+        overflow-y: auto;
+    }
+
+    .mobile-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .mobile-list li {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 20px;
+        font-size: 14px;
+        cursor: pointer;
+        color: #026786;
+        border-bottom: 1px solid #f0f0f0;
+        transition: background 0.2s ease;
+    }
+
+    .mobile-list li:last-child {
+        border-bottom: none;
+    }
+
+    .mobile-list li:hover {
+        background-color: #f5faff;
+    }
+
+    .mobile-list li.active {
+        background-color: #f5faff;
+        font-weight: 600;
+        border-left: 4px solid #00A3AD;
+    }
+
+    .mobile-list svg {
+        color: #00A3AD;
+        font-size: 18px;
+    }
+}
+
+/* Extra Small Mobile (max-width: 360px) */
+@media (max-width: 360px) {
+    .mobile-sidebar {
+        width: 85%;
+        top: 70px;
+        /* छोटे screens के लिए थोड़ा और ऊपर */
+    }
+
+    .mobile-list li {
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+
+    .mobile-sidebar-header {
+        padding: 12px 15px;
+        font-size: 14px;
+    }
+}
+
+/* Navbar height के according adjust करने के लिए */
+@media (max-width: 480px) {
+    body {
+        padding-top: 60px;
+        /* Navbar की height के according */
+    }
+}

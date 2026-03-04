@@ -1,0 +1,218 @@
+.Layout2 {
+    margin-top: 40px;
+}
+
+.main2 {
+    width: 60%;
+    border: 1px solid #E6E6E6;
+    background-color: white;
+    border-radius: 5px;
+}
+
+.main-text {
+    padding: 15px 0px 0px 15px;
+}
+
+.row {
+    padding: 15px 0px 0px 15px;
+}
+
+.main-text h4 {
+    color: #026786;
+    font-family: "Museo-sans";
+    font-weight: 700;
+
+}
+
+.box {
+    border: 2px solid #E6E6E6;
+    width: 23vw;
+    height: 13vh;
+    padding: 75px;
+    position: relative;
+    text-align: center;
+}
+
+.box a {
+    color: #026786;
+    position: absolute;
+    top: 55px;
+    left: 97px;
+}
+
+/* Toggle Section */
+.bringing {
+    margin-top: 38px;
+    margin-left: 20px;
+}
+
+.bringing p {
+    font-size: 13px;
+}
+
+/* Text + Toggle one line perfect align */
+.bringing h6 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+/* Toggle ko right push */
+.bringing .form-check {
+    margin-left: auto;
+}
+
+/* Toggle switch size */
+.form-check-input {
+    width: 40px !important;
+    height: 20px !important;
+    transform: none !important;
+    margin-right: 10px;
+}
+
+h6 {
+    color: #4A4A4A;
+}
+
+p {
+    color: #4A4A4A;
+}
+
+/* ============================================================= */
+/* =====================   TABLET VIEW (<=992px) ================ */
+/* ============================================================= */
+
+@media (max-width: 992px) {
+
+    .main2 {
+        width: 85%;
+    }
+
+    .box {
+        width: 30vw;
+        height: 28vh;
+        padding: 60px;
+    }
+
+    .bringing {
+        margin-left: 10px;
+    }
+}
+
+/* ============================================================= */
+/* =====================   MOBILE VIEW (<=768px) ================ */
+/* ============================================================= */
+
+@media (max-width: 768px) {
+
+    .main2 {
+        width: 100% !important;
+        padding: 15px !important;
+    }
+
+    .row .section1 {
+        flex-direction: column !important;
+        width: 100% !important;
+        gap: 20px !important;
+    }
+
+    .row .col {
+        width: 100% !important;
+    }
+
+    input,
+    select,
+    button {
+        width: 100% !important;
+    }
+
+    .bringing {
+        margin-top: 10px !important;
+        width: 100% !important;
+        margin-left: 0 !important;
+    }
+
+
+
+    .img-box {
+        width: 100% !important;
+        margin-top: 10px !important;
+    }
+
+    .box {
+        width: 100% !important;
+        max-width: 420px !important;
+        height: auto !important;
+        padding: 25px !important;
+        border: 2px dashed gray !important;
+        text-align: center !important;
+    }
+}
+
+/* ============================================================= */
+/* =================== SMALL MOBILE (<=480px) =================== */
+/* ============================================================= */
+
+@media (max-width: 480px) {
+
+    .box {
+        width: 100%;
+        padding: 30px;
+        position: relative;
+        text-align: center;
+    }
+
+    .bringing {
+        margin-left: 0;
+        font-size: 14px;
+    }
+
+    .bringing h6 {
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    .box a {
+        position: absolute;
+        top: 15px;
+
+    }
+}
+
+/* ============================================================= */
+/* ==================== iPAD MINI (768–1024px) ================== */
+/* ============================================================= */
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    .box {
+        width: 40vw;
+        height: 28vh;
+        padding: 55px;
+        margin: 0 auto;
+    }
+
+    .bringing {
+        margin-left: 15px;
+        font-size: 17px;
+    }
+
+    .toggle svg {
+        width: 26px;
+        height: 26px;
+    }
+}
+
+@media (min-width:375px) {
+    .main2 {
+        margin-top: 11px !important;
+    }
+}
+
+@media (min-width:320px) {
+    .main2 {
+        margin-top: 15px;
+
+    }
+}
